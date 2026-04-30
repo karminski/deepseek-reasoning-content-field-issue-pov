@@ -1,0 +1,2516 @@
+{
+  "stats": {
+    "repeat": 100,
+    "parallel": 5,
+    "http_success": 100,
+    "http_error": 0,
+    "tool_calls": 100,
+    "reasoning_present": 41,
+    "bad_generation": 59,
+    "request_path": "Z:\\works\\github.com\\public\\kimi-cli-benchmarker\\DOCUMENTS\\deepseek-reasoning-content-field-issue-pov\\case-2026-04-30T11-00-01-step43\\request-step-043.json",
+    "log_dir": "Z:\\works\\github.com\\public\\kimi-cli-benchmarker\\DOCUMENTS\\deepseek-reasoning-content-field-issue-pov\\pov-repeat-logs\\request-step-043-20260430T113452Z",
+    "bad_generation_rate": 0.59,
+    "elapsed_s": 161.13873740000417
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:35:03.704475+00:00",
+      "elapsed_s": 10.203981500002556,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "3c9c841f-e562-4e94-95c6-6f47c3377f9c",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 79,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 2,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:35:03.721132+00:00",
+      "elapsed_s": 10.220224599994253,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "f9f85a31-574f-454f-b8b0-40062f04463d",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 111,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 3,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:35:02.294061+00:00",
+      "elapsed_s": 8.791569699998945,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "a84b892e-7780-4902-8c33-4163084430bf",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 4,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:35:02.147686+00:00",
+      "elapsed_s": 8.644751199986786,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "abc48389-933d-45f0-927a-562b703192ab",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 5,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:35:03.218604+00:00",
+      "elapsed_s": 9.7135482999729,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "0f365f4b-3294-4b2f-ae02-f6e12f156a2f",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 122,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 6,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:35:12.367863+00:00",
+      "elapsed_s": 8.66268939996371,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "af30b2a8-e1d9-4d35-aa9e-6ae0565290b9",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 135,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 7,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:35:11.914740+00:00",
+      "elapsed_s": 8.19291380001232,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "6a6e5cff-a4d4-4d78-9dab-dccad5ccdba0",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 69,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 8,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:35:09.742006+00:00",
+      "elapsed_s": 7.447143700032029,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "d16d4b98-62e8-46ce-a819-daa07492dc62",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 9,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:35:09.552036+00:00",
+      "elapsed_s": 7.40358440001728,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "71c570e0-a0df-4f01-8473-d5f5e672fee5",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Glob"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 10,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:35:11.232018+00:00",
+      "elapsed_s": 8.012645999959204,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "64aee98a-426c-460f-8342-ea5a7babb605",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 84,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 11,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:35:19.338424+00:00",
+      "elapsed_s": 6.969866200000979,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "590b6926-d3f6-427b-8a7d-0efa206023d2",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 12,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:35:22.670795+00:00",
+      "elapsed_s": 10.75527060002787,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "af199b2b-d941-4ae3-b1b8-13e6b653ac4b",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "Shell",
+          "Shell"
+        ],
+        "reasoning_chars": 252,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 13,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:35:18.020100+00:00",
+      "elapsed_s": 8.277405600005295,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "dffba64d-838b-4b5a-8a7d-76c56601222e",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 14,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:35:17.113026+00:00",
+      "elapsed_s": 7.560287799977232,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "990c2868-05db-4320-b916-3ab564369231",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 15,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:35:19.028244+00:00",
+      "elapsed_s": 7.795588899985887,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "4315875e-fd3a-484e-b5cf-b56f88d973b7",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 16,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:35:27.921399+00:00",
+      "elapsed_s": 8.582276900007855,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "62566f10-bd4e-4f06-87e2-7e651f26a19b",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 86,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 17,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:35:31.353232+00:00",
+      "elapsed_s": 8.68176389997825,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "148b30c1-11e5-4a9a-84ea-c480f9a71374",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 150,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 18,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:35:24.800393+00:00",
+      "elapsed_s": 6.779580899979919,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "1580077c-5b14-487f-ba08-08a02c4faabb",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 19,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:35:25.022830+00:00",
+      "elapsed_s": 7.909114999987651,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "1b70132f-a9c1-4b07-8baa-14e569e7ccc1",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 109,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 20,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:35:27.476195+00:00",
+      "elapsed_s": 8.447256200015545,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "f07f7312-6c5c-49f5-97d8-ca74b2367ec2",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 21,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:35:35.442890+00:00",
+      "elapsed_s": 7.520873800036497,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "7b51b4ab-5759-4d23-8981-77f142fd6365",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 22,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:35:39.004198+00:00",
+      "elapsed_s": 7.650190700020175,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "844d3785-cb49-4746-aee0-4f7042cb0d25",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 23,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:35:32.663898+00:00",
+      "elapsed_s": 7.862811199971475,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "4d75633c-8b41-4a2b-a51a-455e35c2137e",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 24,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:35:31.786691+00:00",
+      "elapsed_s": 6.763160599977709,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "de22e04d-8ddc-4bcd-af10-e8909171cc9a",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 25,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:35:34.586971+00:00",
+      "elapsed_s": 7.110075999982655,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "47785974-b6c3-45af-a3fd-c4532cedd646",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 88,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 26,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:35:43.354860+00:00",
+      "elapsed_s": 7.911268299969379,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "b143c13d-d8c8-4a68-9424-21c0867d4f17",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 27,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:35:46.885379+00:00",
+      "elapsed_s": 7.880485400033649,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "b82dc03f-6df9-43aa-bdff-3c893aa35271",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 28,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:35:42.371265+00:00",
+      "elapsed_s": 9.706649800005835,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "0b5a43a8-9d2c-4cce-a994-f7337496c6aa",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 123,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 29,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:35:39.536335+00:00",
+      "elapsed_s": 7.748983199999202,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "ad4ca7e0-cbb0-4942-b181-bb07c55ea9e1",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 30,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:35:42.551442+00:00",
+      "elapsed_s": 7.963765599997714,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "3e783442-8673-4bfe-9731-33a2e9a8429b",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 31,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:35:51.599529+00:00",
+      "elapsed_s": 8.243955600017216,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "bfa56c25-5cbd-405d-8125-98f1da51ff10",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 107,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 32,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:35:53.659198+00:00",
+      "elapsed_s": 6.773014599981252,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "3071364d-e195-4e20-9ac1-53b2f831af48",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 33,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:35:50.655924+00:00",
+      "elapsed_s": 8.283956500003114,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "14c71495-38ba-4b53-8ca8-dd35f422a91c",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 96,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 34,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:35:46.868844+00:00",
+      "elapsed_s": 7.33180009998614,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "59b26783-a0c2-4999-81de-fa0cc63adf7a",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 87,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 35,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:35:49.999007+00:00",
+      "elapsed_s": 7.446873900014907,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "994501e8-33d8-4d25-8023-8261408638fa",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 36,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:35:59.354868+00:00",
+      "elapsed_s": 7.754667599976528,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "10463e9d-3c12-4f8a-bea1-c04cbd709483",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 88,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 37,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:35:59.354473+00:00",
+      "elapsed_s": 5.694587900012266,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "40b8dacf-7f2e-4f92-ae3d-825e4cc9da15",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile"
+        ],
+        "reasoning_chars": 80,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 38,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:35:57.509484+00:00",
+      "elapsed_s": 6.852857499965467,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "ca53d02c-9440-45ed-9b79-056bb6a96557",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 39,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:35:54.531931+00:00",
+      "elapsed_s": 7.662403700000141,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "43fd3500-62ed-44e0-b936-68b702e25e34",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 40,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:35:56.402396+00:00",
+      "elapsed_s": 6.402669000031892,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "134f4892-b52d-46f1-83ce-5ac664cf1a55",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Glob"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 41,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:36:05.700409+00:00",
+      "elapsed_s": 6.344883400015533,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "2c9ced56-3380-4c60-babc-82aaf12f81c9",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 42,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:36:07.253060+00:00",
+      "elapsed_s": 7.89778609998757,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "4d2342f3-075c-4b0b-bf9e-479b2e1f7c1b",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 146,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 43,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:36:05.152595+00:00",
+      "elapsed_s": 7.642086300009396,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "102ceebe-f97b-46f8-bac6-fcacbb9db783",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 44,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:36:01.612089+00:00",
+      "elapsed_s": 7.079451200028416,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "3ed67090-5838-43c0-83e6-0ec34ba3e6a5",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 45,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:36:09.086860+00:00",
+      "elapsed_s": 12.683726400020532,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "ebeb427b-2111-48e4-9d67-1aaeaf5e535f",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 679,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 46,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:36:16.253403+00:00",
+      "elapsed_s": 10.552238400036003,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "b7960139-fb2a-4769-a14c-2de02e07e19a",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "Shell",
+          "Shell"
+        ],
+        "reasoning_chars": 94,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 47,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:36:15.494171+00:00",
+      "elapsed_s": 8.24043599999277,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "198dbb15-1962-4878-b309-56c07945868b",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 106,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 48,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:36:11.870027+00:00",
+      "elapsed_s": 6.716571299999487,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "d07e51c6-a940-4257-bde8-b13461cf9e91",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 49,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:36:08.960194+00:00",
+      "elapsed_s": 7.347385099972598,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "da9e4f4a-59ae-479e-ad73-5b7718c082f1",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 50,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:36:17.062318+00:00",
+      "elapsed_s": 7.974734400049783,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "15476718-7506-4ae6-a5fe-e681b3efcdbc",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 51,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:36:23.957836+00:00",
+      "elapsed_s": 7.703756099974271,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "6c96abbb-239e-4337-ae70-9c5ef8a3de33",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 52,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:36:20.093659+00:00",
+      "elapsed_s": 4.598869000037666,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "d7994079-1acc-4ccc-b595-fbe3d877c7b7",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 53,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:36:19.168559+00:00",
+      "elapsed_s": 7.297708600002807,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "09ecdf2d-f660-46ff-b003-6a00394ebbe8",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 114,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 54,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:36:15.814606+00:00",
+      "elapsed_s": 6.853552699962165,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "4b7153fa-b246-4c69-b6ac-f8deec8d3ffb",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 55,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:36:24.474382+00:00",
+      "elapsed_s": 7.411386099993251,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "1cdfd2b4-d941-4a13-965b-0bffe1c6cc4d",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 100,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 56,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:36:28.765147+00:00",
+      "elapsed_s": 4.806563599966466,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "cdceade4-e7ae-442c-a10e-bf89588bf663",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 57,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:36:25.619984+00:00",
+      "elapsed_s": 5.525630299991462,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "af2b8b06-aadc-4d0b-8b04-944d86d6c82c",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile"
+        ],
+        "reasoning_chars": 77,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 58,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:36:26.116754+00:00",
+      "elapsed_s": 6.947503799980041,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "224d25c5-8121-401b-9ad6-c6097e42e206",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 59,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:36:22.780138+00:00",
+      "elapsed_s": 6.964802999980748,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "19ee49be-16eb-4b47-83f3-9d5d1e1553e0",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 60,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:36:32.256776+00:00",
+      "elapsed_s": 7.7816495999577455,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "3017709c-2a00-4dc5-bac0-0fc2db83286f",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 61,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:36:36.429474+00:00",
+      "elapsed_s": 7.663591100019403,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "ec579278-8e80-498d-a45f-ace21e7c6c2e",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 62,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:36:33.160865+00:00",
+      "elapsed_s": 7.540198899980169,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "abf05e6a-c3cf-4978-8bca-b796c8d824f2",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 155,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 63,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:36:34.501396+00:00",
+      "elapsed_s": 8.38386659999378,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "8cf62423-30d1-4e65-a231-4a866043d71f",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 102,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 64,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:36:30.773106+00:00",
+      "elapsed_s": 7.992256500001531,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "45470527-397b-487d-bd08-9ad558e30ddb",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 195,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 65,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:36:40.148670+00:00",
+      "elapsed_s": 7.891151899995748,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "22175976-cc16-4fa9-81a3-aef8f23831a2",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 115,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 66,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:36:44.070044+00:00",
+      "elapsed_s": 7.639888200035784,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "42effce6-dbf1-45b0-b2da-a5e2c9738f6b",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 67,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:36:42.035415+00:00",
+      "elapsed_s": 8.873809700016864,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "5080b4d8-3e6b-4baf-82b8-a17f79c69417",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 67,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 68,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:36:43.159336+00:00",
+      "elapsed_s": 8.657182399998419,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "e7e287a4-3b4f-4519-8a47-7e4c0db02965",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 69,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:36:39.505669+00:00",
+      "elapsed_s": 8.73185589996865,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "5dbaa2fd-188d-49a0-8902-a5898cda07d8",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 95,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 70,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:36:47.937148+00:00",
+      "elapsed_s": 7.787758600024972,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "545402f8-0939-4252-8350-e88352e6dbb6",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 71,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:36:51.397667+00:00",
+      "elapsed_s": 7.326870999997482,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "174b36f4-2fc0-4d84-ab93-714518aa183b",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 82,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 72,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:36:48.061134+00:00",
+      "elapsed_s": 6.025018499989528,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "65bf9d04-d5b9-44de-a542-10e715223925",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 73,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:36:50.128599+00:00",
+      "elapsed_s": 6.96851350000361,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "6f0b6dd4-12a8-4611-b824-89e9eb0f1e13",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 74,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:36:46.445997+00:00",
+      "elapsed_s": 6.939610800007358,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "41046b2d-5b0c-42a6-b329-682b715ad91f",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 75,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:36:55.719869+00:00",
+      "elapsed_s": 7.781972999975551,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "bf6376ef-4e1d-4940-b1f2-c8704fecc53c",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 76,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:36:58.428640+00:00",
+      "elapsed_s": 7.030137400026433,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "f85fff22-2665-4cfa-9310-a278a19aa5e0",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 77,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:36:56.776529+00:00",
+      "elapsed_s": 8.714701899967622,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "2cd56c8b-9ba6-4222-a320-23bba1617fa3",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 93,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 78,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:36:57.173285+00:00",
+      "elapsed_s": 7.043964300013613,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "49628e0e-30cf-4859-bf75-d50538b49963",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 79,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:36:53.680482+00:00",
+      "elapsed_s": 7.233740099996794,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "d1f27d74-a874-48b7-90ad-bea10cad3712",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 80,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:37:03.627889+00:00",
+      "elapsed_s": 7.907284200016875,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "113c5bdc-f603-4b8c-bc65-d2e964024b93",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Glob"
+        ],
+        "reasoning_chars": 88,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 81,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:37:05.097992+00:00",
+      "elapsed_s": 6.668633699999191,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "3d5a5cb5-ea79-4382-bbe3-38c5199e8304",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 61,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 82,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:37:04.561658+00:00",
+      "elapsed_s": 7.784501800022554,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "c3313c76-70d6-4926-b326-439110b12434",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 83,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:37:05.361570+00:00",
+      "elapsed_s": 8.187543800042477,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "cf9a75aa-cfb6-422f-af55-8b7d2cc1f68f",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 84,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:37:01.163883+00:00",
+      "elapsed_s": 7.482666599971708,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "4a85f189-0160-4245-bca7-3bf6cec2a15a",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 85,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:37:11.670566+00:00",
+      "elapsed_s": 8.041969300014898,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "2171f2da-094b-46c2-9517-2176e12582a9",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 223,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 86,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:37:12.345748+00:00",
+      "elapsed_s": 7.2470590000157245,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "9d6ba8e2-853b-46dd-baaf-e0f4f2a1d6ea",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 91,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 87,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:37:12.367572+00:00",
+      "elapsed_s": 7.805213199986611,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "797cee52-8753-481e-846e-59deebf87afd",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 88,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:37:12.384127+00:00",
+      "elapsed_s": 7.021809099998791,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "c210d5b6-830f-4083-a76a-262ae97a1fec",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 89,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:37:09.071945+00:00",
+      "elapsed_s": 7.907257999991998,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "5dd0ce3d-a10b-4455-9fce-c801bbf8fd4c",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 90,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:37:18.479964+00:00",
+      "elapsed_s": 6.8086463999934494,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "7899ba50-e854-4b26-954d-d92491397111",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 91,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:37:19.337608+00:00",
+      "elapsed_s": 6.991171100002248,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "b77598d1-1958-4962-a7fb-5c6242727681",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 92,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:37:20.155189+00:00",
+      "elapsed_s": 7.78692649997538,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "b97ef594-a0aa-4152-aa41-c154147636d5",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 115,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 93,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:37:20.629056+00:00",
+      "elapsed_s": 8.244270099967252,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "4e49c9ef-77e7-4577-be44-d8ca09c70a00",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 58,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 94,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:37:17.042781+00:00",
+      "elapsed_s": 7.969978199980687,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "3b2e9019-2a3d-4de0-8b8b-8e6ff3ddd767",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 96,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 95,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:37:25.996374+00:00",
+      "elapsed_s": 7.515690100030042,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "6aa467ea-1781-4ff1-9275-0beed6f8972a",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 96,
+      "worker_id": 1,
+      "ts": "2026-04-30T11:37:27.081846+00:00",
+      "elapsed_s": 7.743457100004889,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "f5515367-b9fa-48e1-a1f1-63690326b0ad",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 97,
+      "worker_id": 2,
+      "ts": "2026-04-30T11:37:28.610566+00:00",
+      "elapsed_s": 8.454679000016768,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "d2a66fd1-4ab2-43a4-b65d-fbc23ab6fa61",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 115,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 98,
+      "worker_id": 3,
+      "ts": "2026-04-30T11:37:31.024976+00:00",
+      "elapsed_s": 10.395123199967202,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "2e5e99aa-f5c2-4e18-a9b0-b5350e8ef4d9",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": true,
+        "is_bad_generation": false,
+        "tool_names": [
+          "ReadFile",
+          "ReadFile",
+          "ReadFile"
+        ],
+        "reasoning_chars": 110,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 99,
+      "worker_id": 4,
+      "ts": "2026-04-30T11:37:24.643873+00:00",
+      "elapsed_s": 7.600381700030994,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "079c7ab8-3bc8-4ed3-93fd-489737691677",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    },
+    {
+      "round": 100,
+      "worker_id": 5,
+      "ts": "2026-04-30T11:37:33.905672+00:00",
+      "elapsed_s": 7.908570099971257,
+      "status_code": 200,
+      "error": null,
+      "diagnosis": {
+        "parsed": true,
+        "status_code": 200,
+        "source": "sse",
+        "response_id": "d1207e61-9333-438a-baf7-cbb38c52b8ab",
+        "model": "deepseek-v4-pro",
+        "finish_reason": "tool_calls",
+        "has_tool_calls": true,
+        "has_reasoning": false,
+        "is_bad_generation": true,
+        "tool_names": [
+          "ReadFile",
+          "Shell"
+        ],
+        "reasoning_chars": 0,
+        "content_chars": 0
+      }
+    }
+  ]
+}

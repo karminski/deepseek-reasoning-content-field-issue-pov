@@ -1,0 +1,324 @@
+{
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "Agent",
+        "description": "Launch or resume a subagent to perform a delegated investigation or implementation task.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "description": {
+              "type": "string",
+              "description": "A short 3-5 word description of the task."
+            },
+            "prompt": {
+              "type": "string",
+              "description": "The task for the agent to perform."
+            },
+            "subagent_type": {
+              "type": "string",
+              "description": "The built-in agent type to use.",
+              "default": "coder"
+            },
+            "model": {
+              "type": "string",
+              "description": "Optional model override."
+            },
+            "resume": {
+              "type": "string",
+              "description": "Optional agent ID to resume instead of creating a new instance."
+            },
+            "run_in_background": {
+              "type": "boolean",
+              "description": "Whether to run the agent in the background.",
+              "default": false
+            },
+            "timeout": {
+              "type": "integer",
+              "description": "Timeout in seconds for the agent task.",
+              "minimum": 30,
+              "maximum": 3600
+            }
+          },
+          "required": ["description", "prompt"],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "ReadFile",
+        "description": "Read text from a file, optionally starting at a specific line and limiting the number of lines.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "The path to the file to read. Absolute paths are required when reading outside the working directory."
+            },
+            "line_offset": {
+              "type": "integer",
+              "description": "The line number to start reading from. Use 1 for the first line. Negative values read from the end.",
+              "default": 1
+            },
+            "n_lines": {
+              "type": "integer",
+              "description": "The number of lines to read.",
+              "default": 1000,
+              "minimum": 1
+            }
+          },
+          "required": ["path"],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "Grep",
+        "description": "Search file contents with ripgrep.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "pattern": {
+              "type": "string",
+              "description": "The regular expression pattern to search for in file contents."
+            },
+            "path": {
+              "type": "string",
+              "description": "File or directory to search in.",
+              "default": "."
+            },
+            "glob": {
+              "type": "string",
+              "description": "Glob pattern to filter files, such as *.js or *.{ts,tsx}."
+            },
+            "output_mode": {
+              "type": "string",
+              "description": "Output mode.",
+              "enum": ["content", "files_with_matches", "count_matches"],
+              "default": "files_with_matches"
+            },
+            "-B": {
+              "type": "integer",
+              "description": "Number of lines to show before each match."
+            },
+            "-A": {
+              "type": "integer",
+              "description": "Number of lines to show after each match."
+            },
+            "-C": {
+              "type": "integer",
+              "description": "Number of lines to show before and after each match."
+            },
+            "-n": {
+              "type": "boolean",
+              "description": "Show line numbers in content output.",
+              "default": true
+            },
+            "-i": {
+              "type": "boolean",
+              "description": "Case insensitive search.",
+              "default": false
+            },
+            "type": {
+              "type": "string",
+              "description": "File type to search, such as py, js, ts, go, or java."
+            },
+            "head_limit": {
+              "type": "integer",
+              "description": "Limit output to the first N lines or entries. Pass 0 for unlimited.",
+              "default": 250,
+              "minimum": 0
+            },
+            "offset": {
+              "type": "integer",
+              "description": "Skip first N lines or entries before applying head_limit.",
+              "default": 0,
+              "minimum": 0
+            },
+            "multiline": {
+              "type": "boolean",
+              "description": "Enable multiline search mode.",
+              "default": false
+            },
+            "include_ignored": {
+              "type": "boolean",
+              "description": "Include files ignored by .gitignore or other ignore rules.",
+              "default": false
+            }
+          },
+          "required": ["pattern"],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "Glob",
+        "description": "Search for files or directories matching a glob pattern.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "pattern": {
+              "type": "string",
+              "description": "Glob pattern to match files or directories."
+            },
+            "directory": {
+              "type": "string",
+              "description": "Absolute path to the directory to search in. Defaults to the working directory."
+            },
+            "include_dirs": {
+              "type": "boolean",
+              "description": "Whether to include directories in results.",
+              "default": true
+            }
+          },
+          "required": ["pattern"],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "WriteFile",
+        "description": "Write content to a file, overwriting it or appending to it.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "The path to the file to write."
+            },
+            "content": {
+              "type": "string",
+              "description": "The content to write to the file."
+            },
+            "mode": {
+              "type": "string",
+              "description": "Write mode.",
+              "enum": ["overwrite", "append"],
+              "default": "overwrite"
+            }
+          },
+          "required": ["path", "content"],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "StrReplaceFile",
+        "description": "Edit a file by replacing one or more old strings with new strings.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "The path to the file to edit."
+            },
+            "edit": {
+              "type": "object",
+              "description": "The edit to apply to the file.",
+              "properties": {
+                "old": {
+                  "type": "string",
+                  "description": "The old string to replace."
+                },
+                "new": {
+                  "type": "string",
+                  "description": "The replacement string."
+                },
+                "replace_all": {
+                  "type": "boolean",
+                  "description": "Whether to replace all occurrences.",
+                  "default": false
+                }
+              },
+              "required": ["old", "new"],
+              "additionalProperties": false
+            }
+          },
+          "required": ["path", "edit"],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "SetTodoList",
+        "description": "Read or update the current todo list.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "todos": {
+              "type": "array",
+              "description": "The updated todo list. If omitted or null, returns the current todo list.",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "description": "The title of the todo.",
+                    "minLength": 1
+                  },
+                  "status": {
+                    "type": "string",
+                    "description": "The status of the todo.",
+                    "enum": ["pending", "in_progress", "done"]
+                  }
+                },
+                "required": ["title", "status"],
+                "additionalProperties": false
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "ExitPlanMode",
+        "description": "Submit a plan for user approval and exit plan mode.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "options": {
+              "type": "array",
+              "description": "Optional selectable approaches when the plan contains multiple alternatives.",
+              "maxItems": 3,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "type": "string",
+                    "description": "Short name for this option, 1-8 words."
+                  },
+                  "description": {
+                    "type": "string",
+                    "description": "Brief summary of this approach and its trade-offs.",
+                    "default": ""
+                  }
+                },
+                "required": ["label"],
+                "additionalProperties": false
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": "auto",
+  "parallel_tool_calls": true
+}

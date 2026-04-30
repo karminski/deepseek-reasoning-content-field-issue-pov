@@ -1,0 +1,24 @@
+{
+  "request_path": "Z:\\works\\github.com\\public\\kimi-cli-benchmarker\\DOCUMENTS\\deepseek-reasoning-content-field-issue-pov\\case-2026-04-30T11-00-01-step43\\request-step-044.json",
+  "patched_message_index": 49,
+  "results": [
+    {
+      "variant": "empty-string",
+      "status_code": 200,
+      "is_success": true,
+      "elapsed_s": 13.021967600041535,
+      "request_path": "Z:\\works\\github.com\\public\\kimi-cli-benchmarker\\DOCUMENTS\\deepseek-reasoning-content-field-issue-pov\\reasoning-echo-logs\\request-step-044-20260430T115249Z\\empty-string-request.json",
+      "response_path": "Z:\\works\\github.com\\public\\kimi-cli-benchmarker\\DOCUMENTS\\deepseek-reasoning-content-field-issue-pov\\reasoning-echo-logs\\request-step-044-20260430T115249Z\\empty-string-response.txt",
+      "response_preview": "data: {\"id\":\"adeae285-8395-429d-9337-e4a371b5ae6a\",\"object\":\"chat.completion.chunk\",\"created\":1777549971,\"model\":\"deepseek-v4-pro\",\"system_fingerprint\":\"fp_9954b31ca7_prod0820_fp8_kvcache_20260402\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":null,\"reasoning_content\":\"\"},\"logprobs\":null,\"finish_reason\":null}],\"usage\":null}\n\ndata: {\"id\":\"adeae285-8395-429d-9337-e4a371b5ae6a\",\"object\":\"chat.completion.chunk\",\"created\":1777549971,\"model\":\"deepseek-v4-pro\",\"system_fingerprint\":\"fp_9954b31ca7_prod0820_fp8_kvcache_20260402\",\"choices\":[{\"index\":0,\"delta\":{\"content\":null,\"reasoning_content\":\"Let\"},\"logprobs\":null,\"finish_reason\":null}],\"usage\":null}\n\ndata: {\"id\":\"adeae285-8395-429d-9337-e4a371b5ae6a\",\"object\":\"chat.completion.chunk\",\"created\":1777549971,\"model\":\"deepseek-v4-pro\",\"system_fingerprint\":\"fp_9954b31ca7_prod0820_fp8_kvcache_20260402\",\"choices\":[{\"index\":0,\"delta\":{\"content\":null,\"reasoning_content\":\" me\"},\"logprobs\":null,\"finish_reason\":null}],\"usage\":null}\n\ndata: {\"i"
+    },
+    {
+      "variant": "empty-object",
+      "status_code": 400,
+      "is_success": false,
+      "elapsed_s": 1.1433128999779,
+      "request_path": "Z:\\works\\github.com\\public\\kimi-cli-benchmarker\\DOCUMENTS\\deepseek-reasoning-content-field-issue-pov\\reasoning-echo-logs\\request-step-044-20260430T115249Z\\empty-object-request.json",
+      "response_path": "Z:\\works\\github.com\\public\\kimi-cli-benchmarker\\DOCUMENTS\\deepseek-reasoning-content-field-issue-pov\\reasoning-echo-logs\\request-step-044-20260430T115249Z\\empty-object-response.txt",
+      "response_preview": "{\"error\":{\"message\":\"Failed to deserialize the JSON body into the target type: messages[49]: invalid type: map, expected a string at line 1 column 277483\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}}"
+    }
+  ]
+}

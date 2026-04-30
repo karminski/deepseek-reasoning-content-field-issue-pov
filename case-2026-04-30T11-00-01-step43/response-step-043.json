@@ -1,0 +1,49 @@
+{
+  "step": "43",
+  "chunks": 132,
+  "response_ids": [
+    "439887c6-c530-4b68-a10f-b22282d28dd7"
+  ],
+  "reasoning_content": "",
+  "content": "",
+  "finish_reasons": [
+    "tool_calls"
+  ],
+  "usage": {
+    "completion_tokens": 191,
+    "prompt_tokens": 78659,
+    "total_tokens": 78850,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 78464
+    },
+    "prompt_cache_hit_tokens": 78464,
+    "prompt_cache_miss_tokens": 195
+  },
+  "structured_tool_calls": [
+    {
+      "index": 0,
+      "id": "call_00_FqrqC53vaxsurBU1sKh6nlQ2",
+      "function": {
+        "name": "ReadFile",
+        "arguments": "{\"path\": \"Z:\\\\works\\\\github.com\\\\public\\\\kimi-cli-benchmarker\\\\benchmarks\\\\SillyTavern-1.17.0-human-vibe-coding-sample\\\\src\\\\endpoints\\\\numeric-web.js\"}"
+      }
+    },
+    {
+      "index": 1,
+      "id": "call_01_ScZJMK0L0EdPWEyL0nIYJRnL",
+      "function": {
+        "name": "Shell",
+        "arguments": "{\"command\": \"Get-ChildItem -Path \\\"Z:\\\\works\\\\github.com\\\\public\\\\kimi-cli-benchmarker\\\\benchmarks\\\\SillyTavern-1.17.0-human-vibe-coding-sample\\\\public\\\\scripts\\\\extensions\\\\numeric-shell\\\" -Name\", \"description\": \"List numeric-shell extension files\"}"
+      }
+    }
+  ],
+  "dsml_tool_names": [],
+  "errors": []
+}

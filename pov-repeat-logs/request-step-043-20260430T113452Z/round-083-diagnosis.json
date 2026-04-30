@@ -1,0 +1,25 @@
+{
+  "round": 83,
+  "worker_id": 3,
+  "ts": "2026-04-30T11:37:05.361570+00:00",
+  "elapsed_s": 8.187543800042477,
+  "status_code": 200,
+  "error": null,
+  "diagnosis": {
+    "parsed": true,
+    "status_code": 200,
+    "source": "sse",
+    "response_id": "cf9a75aa-cfb6-422f-af55-8b7d2cc1f68f",
+    "model": "deepseek-v4-pro",
+    "finish_reason": "tool_calls",
+    "has_tool_calls": true,
+    "has_reasoning": false,
+    "is_bad_generation": true,
+    "tool_names": [
+      "ReadFile",
+      "Shell"
+    ],
+    "reasoning_chars": 0,
+    "content_chars": 0
+  }
+}

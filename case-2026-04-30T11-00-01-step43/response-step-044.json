@@ -1,0 +1,24 @@
+{
+  "step": "44",
+  "chunks": 1,
+  "response_ids": [],
+  "reasoning_content": "",
+  "content": "",
+  "finish_reasons": [],
+  "usage": null,
+  "structured_tool_calls": [],
+  "dsml_tool_names": [],
+  "errors": [
+    {
+      "type": "BadRequestError",
+      "message": "Error code: 400 - {'error': {'message': 'The `reasoning_content` in the thinking mode must be passed back to the API.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}",
+      "status_code": 400,
+      "body": {
+        "message": "The `reasoning_content` in the thinking mode must be passed back to the API.",
+        "type": "invalid_request_error",
+        "param": null,
+        "code": "invalid_request_error"
+      }
+    }
+  ]
+}

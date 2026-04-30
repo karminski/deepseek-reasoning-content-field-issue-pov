@@ -1,0 +1,25 @@
+{
+  "round": 46,
+  "worker_id": 1,
+  "ts": "2026-04-30T11:36:16.253403+00:00",
+  "elapsed_s": 10.552238400036003,
+  "status_code": 200,
+  "error": null,
+  "diagnosis": {
+    "parsed": true,
+    "status_code": 200,
+    "source": "sse",
+    "response_id": "b7960139-fb2a-4769-a14c-2de02e07e19a",
+    "model": "deepseek-v4-pro",
+    "finish_reason": "tool_calls",
+    "has_tool_calls": true,
+    "has_reasoning": true,
+    "is_bad_generation": false,
+    "tool_names": [
+      "Shell",
+      "Shell"
+    ],
+    "reasoning_chars": 94,
+    "content_chars": 0
+  }
+}
